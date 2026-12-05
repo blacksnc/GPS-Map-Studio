@@ -63,7 +63,7 @@ Switch to the branch matching your cycling computer (or download its ZIP directl
 1. **Install Prerequisites:**
    * **Java 17+** ([Adoptium Temurin](https://adoptium.net/))
    * **Python 3.10+** ([python.org](https://www.python.org/downloads/) — check *"Add Python to PATH"*)
-   * **Osmosis + Mapsforge Writer:** Extract `osmosis-0.49.2.zip` (or newer) inside the project folder and copy `mapsforge-map-writer-0.31.0-jar-with-dependencies.jar` into `osmosis-*\lib\default\`.
+   * **Osmosis + Mapsforge Writer:** Extract `osmosis-0.49.2.zip` (or newer) inside the project folder and copy `mapsforge-map-writer-0.31.0-jar-with-dependencies.jar` into `osmosis-*\lib\`.
 2. **Checkout or Download Your Device Branch:**
    ```bash
    git clone -b cs600 https://github.com/<your-user>/<your-repo>.git
@@ -93,7 +93,7 @@ Este repositório foi organizado com uma **branch base limpa (`main`)** contendo
 
 ### 2. Como Baixar e Executar (Sem Precisar Abrir o CMD)
 1. Instale o **Java 17+** ([Adoptium](https://adoptium.net/)) e o **Python 3.10+** ([python.org](https://www.python.org/downloads/)).
-2. Extraia o **Osmosis** (`osmosis-0.49.2.zip` ou superior) dentro da pasta do projeto e copie o plugin `mapsforge-map-writer-0.31.0-jar-with-dependencies.jar` para `osmosis-*\lib\default\`.
+2. Extraia o **Osmosis** (`osmosis-0.49.2.zip` ou superior) dentro da pasta do projeto e copie o plugin `mapsforge-map-writer-0.31.0-jar-with-dependencies.jar` para `osmosis-*\lib\`.
 3. Selecione a branch do seu aparelho no GitHub (`cs600`, `bsc300` ou `navpro`), baixe os arquivos e dê um **duplo clique** no arquivo `*_studio.py` correspondente pelo Explorador de Arquivos do Windows.
 
 ### 3. Referências e Trabalhos Anteriores da Comunidade
