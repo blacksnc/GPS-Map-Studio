@@ -96,6 +96,8 @@ cs600-map-studio/
 2. Copy the generated `*.map` file(s) into the **`Maps`** folder on the device (keep only non-overlapping maps for the same region to avoid rendering conflicts).
 3. Safely eject/disconnect the USB cable before turning on or viewing the map screen.
 
+`Quick Device Tip:` Back up and remove your older .map files before copying new ones so overlapping tiles don't cause conflicts. Moving your old maps into a separate folder on the device (e.g., /maps_bkp) and copying the new map into the main folder is much faster than transferring everything over USB again.
+
 ---
 
 ### 6. References & Prior Community Work
@@ -161,6 +163,8 @@ O tema visual embutido no firmware do Coospo CS600 é travado e reconhece apenas
 1. Conecte o CS600 ao computador via cabo USB.
 2. Copie os arquivos `*.map` gerados para a pasta **`Maps`** do aparelho (evite manter dois mapas cobrindo a mesma área simultaneamente).
 3. Desconecte o cabo USB antes de abrir a tela de mapa no aparelho.
+
+`Dica rápida:` Faça o backup e remova os seus arquivos .map antes de copiar os novos para evitar que haja sobreposição de área e conflitos aconteçam. Mover os seus mapas antigos para uma pasta separada no dispositivo (ex., /maps_bkp) e copiar o novo mapa para a pasta principal é muito mais rápido do que copiar tudo para o dispositivo via USB novamente.
 
 ---
 
