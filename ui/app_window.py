@@ -732,10 +732,15 @@ class GPSMapStudioApp:
         if osm_path and os.path.isfile(osm_path):
             messages.append(f"[OK] {self.tr('health_osm_ok')}")
             osm_root = os.path.dirname(os.path.dirname(osm_path))
-            lib_dir = os.path.join(osm_root, "lib", "default")
-            jars = glob.glob(os.path.join(lib_dir, "mapsforge-map-writer*.jar"))
+            lib_base = os.path.join(osm_root, "lib")
+            jars = (
+                glob.glob(os.path.join(lib_base, "mapsforge-map-writer*.jar"))
+                + glob.glob(os.path.join(lib_base, "default", "mapsforge-map-writer*.jar"))
+                + glob.glob(os.path.join(lib_base, "**", "mapsforge-map-writer*.jar"), recursive=True)
+            )
             if jars:
-                messages.append(f"[OK] {self.tr('health_jar_ok', jar=os.path.basename(jars[0]))}")
+                rel_jar = os.path.relpath(jars[0], osm_root)
+                messages.append(f"[OK] {self.tr('health_jar_ok', jar=rel_jar)}")
             else:
                 ok_all = False
                 messages.append(f"[!] {self.tr('health_jar_fail')}")
