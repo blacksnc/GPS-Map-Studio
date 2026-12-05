@@ -78,7 +78,7 @@ cs600-map-studio/
 2. **Python 3.10 or newer:** Download from [python.org](https://www.python.org/downloads/) (check **"Add Python to PATH"** during installation).
 3. **Osmosis + Mapsforge Writer Plugin:**
    * Download `osmosis-0.49.2.zip` (or newer) from [Osmosis Releases](https://github.com/openstreetmap/osmosis/releases) and extract it into the project folder (e.g., `cs600-map-studio\osmosis-0.49.2\`).
-   * Download `mapsforge-map-writer-0.31.0-jar-with-dependencies.jar` (or compatible Mapsforge 0.20+/0.31+ fat JAR) and place it inside `osmosis-0.49.2\lib\default\`.
+   * Download `mapsforge-map-writer-0.31.0-jar-with-dependencies.jar` (or compatible Mapsforge 0.20+/0.31+ fat JAR) and place it inside `osmosis-0.49.2\lib\`.
 
 #### Step 2 — Download Map Data (`.osm.pbf`)
 * **Country / State extracts:** [Geofabrik Download Server](https://download.geofabrik.de/)
@@ -144,7 +144,7 @@ O tema visual embutido no firmware do Coospo CS600 é travado e reconhece apenas
 2. **Python 3.10 ou superior:** Instale a partir de [python.org](https://www.python.org/downloads/) (marque **"Add Python to PATH"**).
 3. **Osmosis + Plugin Mapsforge:**
    * Baixe o `osmosis-0.49.2.zip` (ou versão mais recente) e extraia dentro da pasta do projeto (ex.: `cs600-map-studio\osmosis-0.49.2\`). O programa detecta automaticamente qualquer pasta contendo `osmosis` no nome.
-   * Coloque o arquivo `mapsforge-map-writer-0.31.0-jar-with-dependencies.jar` dentro de `osmosis-0.49.2\lib\default\`.
+   * Coloque o arquivo `mapsforge-map-writer-0.31.0-jar-with-dependencies.jar` dentro de `osmosis-0.49.2\lib\`.
 
 #### Passo 2 — Baixar os Dados do Mapa (`.osm.pbf`)
 * **Estados ou países inteiros:** [Geofabrik](https://download.geofabrik.de/)
