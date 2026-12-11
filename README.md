@@ -77,6 +77,14 @@ Cycling computer firmwares ignore standard OSM tags unless they match the intern
 * **Suggestions & Field Reports:** Tested a map on your ride or want to share feedback on any device profile? Open an **Issue** or **Discussion** here in the repository!
 * **Add Your Own Cycling Computer Profile:** Device profiles live in `core/devices/` (`cs600.py`, `bsc300.py`, `navpro.py`) as clean, short Python dataclasses defining zoom intervals, default layers, and writer options. Feel free to **fork the repository**, duplicate a profile in `core/devices/` for your GPS unit (e.g., Magene, Bryton, Wahoo, Garmin), and submit a Pull Request!
 
+### References & Prior Community Work
+Although this tool was built from scratch around empirical on-device calibration grids, it builds upon the foundational open-source ecosystem and earlier community research on Mapsforge cycling computers:
+* **Hagensieker — Coospo CS600 Custom Maps Guide:** [https://hagensieker.com/2026/06/08/coospo-cs600-maps-building-a-custom-map/](https://hagensieker.com/2026/06/08/coospo-cs600-maps-building-a-custom-map/)
+* **Se7enLC — Coospo Map Generation:** [https://github.com/Se7enLC/coospo-map-generation](https://github.com/Se7enLC/coospo-map-generation)
+* **manujedi — BSC300-Maps:** [https://github.com/manujedi/BSC300-Maps](https://github.com/manujedi/BSC300-Maps)
+* **adrianf0 — bsc300_maps:** [https://github.com/adrianf0/bsc300_maps](https://github.com/adrianf0/bsc300_maps)
+* **OpenStreetMap, Mapsforge & Osmosis:** Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), compiled via [Osmosis](https://github.com/openstreetmap/osmosis) and [Mapsforge Map-Writer](https://github.com/mapsforge/mapsforge).
+
 ---
 ---
 
@@ -152,3 +160,11 @@ Os firmwares de ciclocomputadores ignoram diversas tags padrão do OpenStreetMap
 
 * **Opiniões e Testes em Campo:** Usou os mapas no seu pedal ou quer compartilhar impressões sobre algum perfil? Abra uma **Issue** ou **Discussion** aqui no repositório!
 * **Adicione o Perfil do Seu Próprio GPS:** Os perfis ficam organizados em `core/devices/` (`cs600.py`, `bsc300.py`, `navpro.py`) como estruturas curtas em Python (`@dataclass`) definindo intervalos de zoom, camadas padrão e tipo de gravação. Sinta-se à vontade para fazer um **fork do repositório**, duplicar um perfil em `core/devices/` para o seu aparelho (ex.: Magene, Bryton, Wahoo, Garmin) e enviar um *Pull Request*!
+
+### Referências e Trabalhos Anteriores da Comunidade
+Embora esta ferramenta tenha sido desenvolvida de forma independente a partir de testes próprios de calibração, reconhecemos e referenciamos as iniciativas pioneiras da comunidade sobre mapas Mapsforge em ciclocomputadores:
+* **Hagensieker — Coospo CS600 Custom Maps Guide:** [https://hagensieker.com/2026/06/08/coospo-cs600-maps-building-a-custom-map/](https://hagensieker.com/2026/06/08/coospo-cs600-maps-building-a-custom-map/)
+* **Se7enLC — Coospo Map Generation:** [https://github.com/Se7enLC/coospo-map-generation](https://github.com/Se7enLC/coospo-map-generation)
+* **manujedi — BSC300-Maps:** [https://github.com/manujedi/BSC300-Maps](https://github.com/manujedi/BSC300-Maps)
+* **adrianf0 — bsc300_maps:** [https://github.com/adrianf0/bsc300_maps](https://github.com/adrianf0/bsc300_maps)
+* **OpenStreetMap, Mapsforge & Osmosis:** Dados de mapa © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), compilados com [Osmosis](https://github.com/openstreetmap/osmosis) e [Mapsforge Map-Writer](https://github.com/mapsforge/mapsforge).
